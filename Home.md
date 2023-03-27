@@ -1,7 +1,6 @@
 # Welcome to the trainboard wiki!
 
-
-## Trainboard is a project entirely built on Node.js
+**Trainboard is a project entirely built on Node.js**
 
 Our technologies are as follows:
 - React.js
