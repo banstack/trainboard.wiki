@@ -25,7 +25,7 @@ cd trainboard
 Install the node dependancies 
 
 ```shell
-npm install
+npm install --legacy-peer-deps
 ```
 
 Note: We are assuming you have Node.js installed on your system (Download Node.js [here](https://nodejs.org/en/download/))
